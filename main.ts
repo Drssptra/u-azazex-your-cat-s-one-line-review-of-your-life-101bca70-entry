@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "He answers work emails at 2 a.m., pays rent on a flat he's never in, and dates like a subscription he forgot to cancel; I nap 16 hours and somehow own the place.";
+  "2/5 stars: he works 60 hours to rent my sunbeam, apologizes to chairs he bumps, eats at the sink, texts his ex at 2 a.m.; I nap 16 hours, run the place — and he still thinks he rescued me.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line);
